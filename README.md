@@ -399,7 +399,7 @@ npm run scan:pii
 9. `policy.html` открывается в новой вкладке, содержит текст 152-ФЗ.
 10. **Демо НЕ принимает заявки** — предупредить заказчика: это витрина интерфейса.
 11. `https://…github.io/…/logs/submissions.log` и `…/config/managers.php` → **404** (файлов нет в публикации).
-12. Демо-ссылка: https://bojulka2-ship-it.github.io/Repetitor/
+12. Демо-ссылка: https://bojulka2.github.io/Repetitor/
 
 Локально реальную отправку (в режиме test) проверяйте через `php -S 127.0.0.1:8080` и `logs/submissions.log`.
 
@@ -619,4 +619,4 @@ git pull origin master
 git push origin master
 ```
 
-**Приёмка:** `ACCEPTANCE_CHECKLIST.md` · **Аудит:** `AUDIT_REPORT.md` · **Демо:** https://bojulka2-ship-it.github.io/Repetitor/
+**Приёмка:** `ACCEPTANCE_CHECKLIST.md` · **Аудит:** `AUDIT_REPORT.md` · **Демо:** https://bojulka2.github.io/Repetitor/
